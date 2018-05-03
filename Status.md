@@ -20,3 +20,4 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Reported [Client DNS is broken with systemd-networkd](https://bugs.launchpad.net/ltsp/+bug/1756260).
 - Reported [Files are created in the /target/run directory](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1767294).
 - Closed [Epoptes (or python) ignores /etc/nsswitch.conf (winbind name provider)](https://github.com/Epoptes/epoptes/issues/51)
+- Commented on [Create a flatpak version of Epoptes on flathub](https://github.com/Epoptes/epoptes/issues/50)
