@@ -1,0 +1,21 @@
+# Epoptes GSoC2018 Project Status
+I'll be recording the development progress in this wiki page.
+
+## Preliminary work
+As part of my GSoC proposal, I submitted the following pull requests in github:
+
+- [Convert lock-screen to Python 3 / GTK 3 (issue #45)](https://github.com/Epoptes/epoptes/pull/48): migrating lock-screen to Python 3 / GTK 3 was rather straightforward. I took the opportunity to also add support for HiDPI monitors, giving appropriate sizes for the lock screen icon and text, and to make it work in the absence of a window manager (issue [#47](https://github.com/Epoptes/epoptes/issues/47)), for example in client login screens.
+- [Convert screenshot to Python3/Gtk3 (issue #46)](https://github.com/Epoptes/epoptes/pull/49): migrating screenshot to Python 3 / GTK 3 was a bit more challenging. Quite a bit of searching was required to map the old API into the new one, and I also bumped into issues with text encodings on stdout on Python 3, and even internal issues with the padding of the pixmap last line. I made sure the result works fine with the current Epoptes version, and I also did some benchmarking research.
+
+
+## April 23 - May 14: Community Bonding
+- Created this repository and wiki.
+- Installed Ubuntu MATE 18.04 in my workstation and in 32bit/64bit VirtualBox VMs.
+- Locally fixed several LTSP issues; I'll properly upstream them later on.
+- Affected by [`xtigervncviewer -listen` accepts only one connection](https://github.com/TigerVNC/tigervnc/issues/400). Manually replaced tigervnc with xvnc4viewer which is still available in Ubuntu 18.04 but not in Debian Stretch+.
+- Reported [VNC connections crash in newer distributions](https://github.com/Epoptes/epoptes/issues/52).
+- Reported [Clicking on fcitx applet hangs Ubuntu MATE](https://github.com/fcitx/fcitx/issues/411).
+- Verified [bash crashes in qemu-user environments (bionic)](https://bugs.launchpad.net/ubuntu/bionic/+source/qemu/+bug/1751011).
+- Participated in [replacement of ifupdown with netplan needs integration for /etc/network/if{up,down}.d scripts](https://bugs.launchpad.net/ubuntu/+source/openvswitch/+bug/1718227).
+- Reported [Client DNS is broken with systemd-networkd](https://bugs.launchpad.net/ltsp/+bug/1756260).
+- Reported [Files are created in the /target/run directory](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1767294).
