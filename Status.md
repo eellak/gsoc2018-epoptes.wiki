@@ -19,3 +19,4 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Participated in [replacement of ifupdown with netplan needs integration for /etc/network/if{up,down}.d scripts](https://bugs.launchpad.net/ubuntu/+source/openvswitch/+bug/1718227).
 - Reported [Client DNS is broken with systemd-networkd](https://bugs.launchpad.net/ltsp/+bug/1756260).
 - Reported [Files are created in the /target/run directory](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1767294).
+- Closed [Epoptes (or python) ignores /etc/nsswitch.conf (winbind name provider)](https://github.com/Epoptes/epoptes/issues/51)
