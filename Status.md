@@ -21,3 +21,4 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Reported [Files are created in the /target/run directory](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1767294).
 - Closed [Epoptes (or python) ignores /etc/nsswitch.conf (winbind name provider)](https://github.com/Epoptes/epoptes/issues/51)
 - Closed [Create a flatpak version of Epoptes on flathub](https://github.com/Epoptes/epoptes/issues/50).
+- Confirmed that [these patches](https://github.com/LibVNC/x11vnc/pull/25) solve [debian bug #859213, x11vnc: stack smashing detected: x11vnc terminated](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=859213).
