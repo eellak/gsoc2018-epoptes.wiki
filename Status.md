@@ -24,3 +24,5 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Confirmed that [these patches](https://github.com/LibVNC/x11vnc/pull/25) solve [debian bug #859213, x11vnc: stack smashing detected: x11vnc terminated](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=859213).
 - Tried various Python IDEs: spyder, thonny, eric, atom, pycharm. Commented in [Unable to installing atom-amd64.deb on Ubuntu 17.04](https://github.com/atom/atom/issues/14358).
 - Chat with the Gtk devs in #gtk; apparently using MessageDialog() without a window isn't a supported use case. We need to rewrite epoptes-client/message using Gtk.Window.
+- Answered [Epoptes service not starting on KDE Neon (Ubuntu 16.04)](https://answers.launchpad.net/epoptes/+question/668454).
+- Updated a few links in http://epoptes.org.
