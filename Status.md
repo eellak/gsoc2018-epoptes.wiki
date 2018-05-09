@@ -26,3 +26,6 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Chat with the Gtk devs in #gtk; apparently using MessageDialog() without a window isn't a supported use case. We need to rewrite epoptes-client/message using Gtk.Window.
 - Answered [Epoptes service not starting on KDE Neon (Ubuntu 16.04)](https://answers.launchpad.net/epoptes/+question/668454).
 - Updated a few links in http://epoptes.org.
+- Pull request: [Migrate epoptes-client/lock-screen](https://github.com/eellak/gsoc2018-epoptes/pull/1).
+- Pull request: [Migrate epoptes-client/screenshot](https://github.com/eellak/gsoc2018-epoptes/pull/2).
+- Read about [GTK+ Stock Items Deprecation](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub). We'll need to include translations for all labels now, even simple ones like "Close" or "Save".
