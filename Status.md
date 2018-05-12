@@ -27,7 +27,6 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Answered [Epoptes service not starting on KDE Neon (Ubuntu 16.04)](https://github.com/Epoptes/epoptes/issues/55).
 - Updated a few links in http://epoptes.org.
 - Read about [GTK+ Stock Items Deprecation](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub). We'll need to include translations for all labels now, even simple ones like "Close" or "Save".
-- Closed 
 - Pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
 - Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
 - Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
