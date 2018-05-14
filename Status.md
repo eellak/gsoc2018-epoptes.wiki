@@ -31,3 +31,10 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
 - Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
 - Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
+
+## May 14, 2018 - June 15, 2018: Students Work on their Projects
+- Finalized and merged pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
+- Finalized and merged pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
+- Finalized and merged pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
+- Finalized and merged pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
+- Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
