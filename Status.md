@@ -9,32 +9,34 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 
 ## April 23 - May 14: Community Bonding
+### April 23 - April 29:
 - Created this repository and wiki.
 - Installed Ubuntu MATE 18.04 in my workstation and in 32bit/64bit VirtualBox VMs.
 - Locally fixed several LTSP issues; I'll properly upstream them later on.
 - Affected by [`xtigervncviewer -listen` accepts only one connection](https://github.com/TigerVNC/tigervnc/issues/400). Manually replaced tigervnc with xvnc4viewer which is still available in Ubuntu 18.04 but not in Debian Stretch+.
 - Reported [VNC connections crash in newer distributions](https://github.com/Epoptes/epoptes/issues/52).
 - Reported [Clicking on fcitx applet hangs Ubuntu MATE](https://github.com/fcitx/fcitx/issues/411).
+
+### April 30 - May 6:
 - Verified [bash crashes in qemu-user environments (bionic)](https://bugs.launchpad.net/ubuntu/bionic/+source/qemu/+bug/1751011).
 - Participated in [replacement of ifupdown with netplan needs integration for /etc/network/if{up,down}.d scripts](https://bugs.launchpad.net/ubuntu/+source/openvswitch/+bug/1718227).
 - Reported [Client DNS is broken with systemd-networkd](https://bugs.launchpad.net/ltsp/+bug/1756260).
 - Reported [Files are created in the /target/run directory](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1767294).
 - Closed [Epoptes (or python) ignores /etc/nsswitch.conf (winbind name provider)](https://github.com/Epoptes/epoptes/issues/51)
 - Closed [Create a flatpak version of Epoptes on flathub](https://github.com/Epoptes/epoptes/issues/50).
+
+### May 7 - May 13:
 - Confirmed that [these patches](https://github.com/LibVNC/x11vnc/pull/25) solve [debian bug #859213, x11vnc: stack smashing detected: x11vnc terminated](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=859213).
 - Tried various Python IDEs: spyder, thonny, eric, atom, pycharm. Commented in [Unable to installing atom-amd64.deb on Ubuntu 17.04](https://github.com/atom/atom/issues/14358).
 - Chat with the Gtk devs in #gtk; apparently using MessageDialog() without a window isn't a supported use case. We need to rewrite epoptes-client/message using Gtk.Window.
 - Answered [Epoptes service not starting on KDE Neon (Ubuntu 16.04)](https://github.com/Epoptes/epoptes/issues/55).
 - Updated a few links in http://epoptes.org.
 - Read about [GTK+ Stock Items Deprecation](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub). We'll need to include translations for all labels now, even simple ones like "Close" or "Save". Exporting [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) helps in discovering deprecated code.
+
+## May 14, 2018 - June 15, 2018: Students Work on their Projects
+### May 14 - May 20:
 - Pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
 - Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
 - Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
 - Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
-
-## May 14, 2018 - June 15, 2018: Students Work on their Projects
-- Finalized and merged pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
-- Finalized and merged pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
-- Finalized and merged pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
-- Finalized and merged pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
 - Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
