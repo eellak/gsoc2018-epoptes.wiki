@@ -31,12 +31,23 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Chat with the Gtk devs in #gtk; apparently using MessageDialog() without a window isn't a supported use case. We need to rewrite epoptes-client/message using Gtk.Window.
 - Answered [Epoptes service not starting on KDE Neon (Ubuntu 16.04)](https://github.com/Epoptes/epoptes/issues/55).
 - Updated a few links in http://epoptes.org.
-- Read about [GTK+ Stock Items Deprecation](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub). We'll need to include translations for all labels now, even simple ones like "Close" or "Save". Exporting [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) helps in discovering deprecated code.
+- Read about [GTK+ Stock Items Deprecation](https://docs.google.com/document/d/1KCVPoYQBqMbDP11tHPpjW6uaEHrvLUmcDPqKAppCY8o/pub). We'll need to include translations for all labels now, even simple ones like "Close" or "Save".
 
 ## May 14, 2018 - June 15, 2018: Students Work on their Projects
 ### May 14 - May 20:
+- [x] Migrate epoptes-client to Gtk3:
 - Pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
 - Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
 - Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
 - Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
+
+### May 21 - May 27:
+- [ ] Migrate epoptes to Gtk3:
 - Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
+- Replace all deprecated widgets (fortunately glade pinpoints them): GtkHBox, GtkVBox => GtkBox, GtkHButtonBox, GtkVButtonBox => GtkButtonBox, GtkAlignment => GtkGrid etc.
+- Use [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) to discover and replace deprecated code.
+- Pass a parent in set_transient_for() in all dialogs.
+
+### May 28 - June 3:
+- [ ] Migrate epoptes-client to Python3.
+- [ ] Migrate epoptes to Python3.
