@@ -47,6 +47,7 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Replace all deprecated widgets (fortunately glade pinpoints them): GtkHBox, GtkVBox => GtkBox, GtkHButtonBox, GtkVButtonBox => GtkButtonBox, GtkAlignment => GtkGrid etc.
 - Use [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) to discover and replace deprecated code.
 - Pass a parent in set_transient_for() in all dialogs.
+- Read about [GTK Inspector](https://wiki.gnome.org/Projects/GTK%2B/Inspector), to troubleshoot visual issues.
 
 ### May 28 - June 3:
 - [ ] Migrate epoptes-client to Python3.
