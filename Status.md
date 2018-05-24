@@ -42,7 +42,7 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
 
 ### May 21 - May 27:
-- [ ] Migrate epoptes to Gtk3:
+- [x] Migrate epoptes to Gtk3:
 - Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
 - Replace all deprecated widgets (fortunately glade pinpoints them): GtkHBox, GtkVBox => GtkBox, GtkHButtonBox, GtkVButtonBox => GtkButtonBox, GtkAlignment => GtkGrid etc.
 - Use [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) to discover and replace deprecated code.
@@ -51,4 +51,8 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 ### May 28 - June 3:
 - [ ] Migrate epoptes-client to Python3.
+- Read python 2 to 3 migration guides.
 - [ ] Migrate epoptes to Python3.
+- Read python-twisted 2 to 3 migration guides.
+- [ ] Make code PEP8 compliant.
+- Read [PEP8](https://www.python.org/dev/peps/pep-0008/).
