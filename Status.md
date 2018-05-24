@@ -49,13 +49,15 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Pass a parent in set_transient_for() in all dialogs.
 - Read about [GTK Inspector](https://wiki.gnome.org/Projects/GTK%2B/Inspector), to troubleshoot visual issues.
 
+# Scheduled future work:
+
 ### May 28 - June 3:
 - [ ] Migrate epoptes-client to Python3.
 - Read python 2 to 3 migration guides.
 - [ ] Migrate epoptes to Python3.
 - Read python-twisted 2 to 3 migration guides.
 - [ ] Make code PEP8 compliant.
-- Read [PEP8](https://www.python.org/dev/peps/pep-0008/).
+- [ ] Read about [PEP8](https://www.python.org/dev/peps/pep-0008/) and [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
 
 ### June 4 - June 10:
 - [ ] Create launchpad import and recipe for daily builds.
