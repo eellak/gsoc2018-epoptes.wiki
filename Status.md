@@ -56,3 +56,6 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Read python-twisted 2 to 3 migration guides.
 - [ ] Make code PEP8 compliant.
 - Read [PEP8](https://www.python.org/dev/peps/pep-0008/).
+
+### June 4 - June 10:
+- [ ] Create launchpad import and recipe for daily builds.
