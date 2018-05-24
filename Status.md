@@ -61,3 +61,28 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 ### June 4 - June 10:
 - [ ] Create launchpad import and recipe for daily builds.
+
+### June 11 - June 17:
+- [ ] June 11 - June 15: first evaluations.
+
+### June 18 - June 24:
+
+### June 15 - July 1:
+
+### July 2 - July 8:
+
+### July 9 - July 15:
+- [ ] July 9 - July 13: second evaluations.
+
+### July 16 - July 22:
+
+### July 23 - July 29:
+
+### July 30 - August 5:
+
+### August 6 - August 12:
+
+### August 13 - August 19:
+- [ ] August 6 - August 14: students submit code and evaluations.
+- [ ] August 14 - August 21: mentors submit final evaluations.
+- [ ] August 22: results announced.
