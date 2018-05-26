@@ -6,7 +6,9 @@
 - Make all code pep8 compliant; ```apt install pep8```.
 
 ## Chat with mentor:
-- Epoptes freezes without errors when ran from a user that is not a member of the epoptes group.
+- Docstrings, licenses, imports, main().
 - Consider converting all dialog classes to derivatives of Gtk.Dialog. For example, class ClientInformation(Gtk.Dialog).
-- How to conditionally import Gtk only within remoteassistance class?
+- Or maybe converting them to functions instead of classes, when appropriate (e.g. thumbnail).
 - How about module renames, e.g. remote-assistance => remote_assistance.ui?
+- How to conditionally import Gtk only within remoteassistance class?
+- Epoptes freezes without errors when ran from a user that is not a member of the epoptes group.
