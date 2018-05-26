@@ -52,17 +52,18 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 # Scheduled future work:
 
 ### May 28 - June 3:
-- [ ] Migrate epoptes-client to Python3.
+- [ ] Migrate epoptes-client to Python3:
 - Read python 2 to 3 migration guides.
-- [ ] Migrate epoptes to Python3.
+- [ ] Migrate epoptes to Python3:
 - Read python-twisted 2 to 3 migration guides.
-- [ ] Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
-- [ ] Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
-- [ ] Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
-- [ ] Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
-- [ ] Make code as much compliant to the above as possible.
+- [ ] Read about code style guides and software licenses:
+- Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+- Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
+- Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
+- Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
 
 ### June 4 - June 10:
+- [ ] Apply PEP8, PEP257, Sphinx and SPDX guides to the code.
 - [ ] Create launchpad import and recipe for daily builds.
 
 ### June 11 - June 17:
