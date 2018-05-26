@@ -9,3 +9,4 @@
 - Epoptes freezes without errors when ran from a user that is not a member of the epoptes group.
 - Consider converting all dialog classes to derivatives of Gtk.Dialog. For example, class ClientInformation(Gtk.Dialog).
 - How to conditionally import Gtk only within remoteassistance class?
+- How about module renames, e.g. remote-assistance => remote_assistance.ui?
