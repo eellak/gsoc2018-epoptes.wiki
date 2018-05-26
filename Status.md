@@ -56,8 +56,11 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Read python 2 to 3 migration guides.
 - [ ] Migrate epoptes to Python3.
 - Read python-twisted 2 to 3 migration guides.
-- [ ] Make code PEP8 compliant.
-- [ ] Read about [PEP8](https://www.python.org/dev/peps/pep-0008/) and [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
+- [ ] Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+- [ ] Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
+- [ ] Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
+- [ ] Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
+- [ ] Make code as much compliant to the above as possible.
 
 ### June 4 - June 10:
 - [ ] Create launchpad import and recipe for daily builds.
