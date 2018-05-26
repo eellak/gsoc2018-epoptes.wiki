@@ -59,11 +59,12 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - [ ] Read about code style guides and software licenses:
 - Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 - Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
+- Read [DEP-5 -- Machine-readable debian/copyright file](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/).
 - Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
 - Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
 
 ### June 4 - June 10:
-- [ ] Apply PEP8, PEP257, Sphinx and SPDX guides to the code.
+- [ ] Apply PEP8, PEP257, DEP-5, Sphinx and SPDX guides to the code.
 - [ ] Create launchpad import and recipe for daily builds.
 
 ### June 11 - June 17:
