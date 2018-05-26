@@ -9,6 +9,6 @@
 - Docstrings, licenses, imports, main().
 - Consider converting all dialog classes to derivatives of Gtk.Dialog. For example, class ClientInformation(Gtk.Dialog).
 - Or maybe converting them to functions instead of classes, when appropriate (e.g. thumbnail).
-- How about module renames, e.g. remote-assistance => remote_assistance.ui?
+- How about module renames, e.g. remote-assistance => remote_assistance.ui? And server-backwards compatibility, e.g. remote-assistance wrapper?
 - How to conditionally import Gtk only within remoteassistance class?
 - Epoptes freezes without errors when ran from a user that is not a member of the epoptes group.
