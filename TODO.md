@@ -4,6 +4,7 @@
 - [x] [Fix packaging dependencies](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting#Step_3:_Packaging_changes). Example: apt show meld.
 - Remove all deprecation warnings that are displayed when running `export PYTHONWARNINGS=all`.
 - Make all code pep8 compliant; ```apt install pep8```.
+- http://peak.telecommunity.com/DevCenter/PythonEggs#accessing-package-resources
 
 ## Chat with mentor:
 - Docstrings, licenses, imports, main().
