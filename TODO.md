@@ -3,8 +3,8 @@
 - ```<property name="window_position">center</property>```
 - [x] [Fix packaging dependencies](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting#Step_3:_Packaging_changes). Example: apt show meld.
 - Remove all deprecation warnings that are displayed when running `export PYTHONWARNINGS=all`.
-- Make all code pep8 compliant; ```apt install pep8```.
 - http://peak.telecommunity.com/DevCenter/PythonEggs#accessing-package-resources
+- Prepare for deprecated stock icons by inserting all required translations in the codebase, without switching to stock icons yet!
 
 ## Chat with mentor:
 - Docstrings, licenses, imports, main().
