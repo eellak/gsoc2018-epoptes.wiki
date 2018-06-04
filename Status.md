@@ -49,14 +49,12 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Pass a parent in set_transient_for() in all dialogs.
 - Read about [GTK Inspector](https://wiki.gnome.org/Projects/GTK%2B/Inspector), to troubleshoot visual issues.
 
-# Scheduled future work:
-
 ### May 28 - June 3:
-- [ ] Migrate epoptes-client to Python3:
+- [x] Migrate epoptes-client to Python3:
 - Read python 2 to 3 migration guides.
-- [ ] Migrate epoptes to Python3:
+- [x] Migrate epoptes to Python3:
 - Read python-twisted 2 to 3 migration guides.
-- [ ] Read about code style guides and software licenses:
+- [x] Read about code style guides and software licenses:
 - Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 - Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
 - Read [PEP 3101 -- Advanced String Formatting](https://www.python.org/dev/peps/pep-3101/).
@@ -64,15 +62,21 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
 - Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
 
+# Scheduled future work:
+
 ### June 4 - June 10:
-- [ ] Apply PEP8, PEP257, PEP 3101, DEP-5, Sphinx and SPDX guides to the epoptes-client code.
+- [ ] Restructure epoptes-client:
+- Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
+- Restructure or optimize the code wherever necessary.
+- Resolve smaller pending TODOs.
 
 ### June 11 - June 17:
 - [ ] June 11 - June 15: first evaluations.
 - [ ] Create launchpad import and recipe for daily builds.
 
 ### June 18 - June 24:
-- [ ] Apply PEP8, PEP257, PEP 3101, DEP-5, Sphinx and SPDX guides to the epoptes code.
+- [ ] Restructure epoptes:
+- Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
 
 ### June 15 - July 1:
 
