@@ -62,13 +62,13 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
 - Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
 
-# Scheduled future work:
-
 ### June 4 - June 10:
-- [ ] Restructure epoptes-client:
+- [x] Restructure epoptes-client:
 - Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
 - Restructure or optimize the code wherever necessary.
 - Resolve smaller pending TODOs.
+
+# Scheduled future work:
 
 ### June 11 - June 17:
 - [ ] June 11 - June 15: first evaluations.
