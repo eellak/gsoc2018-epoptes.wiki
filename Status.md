@@ -68,31 +68,43 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - Restructure or optimize the code wherever necessary.
 - Resolve smaller pending TODOs.
 
-# Scheduled future work:
-
 ### June 11 - June 17:
-- [ ] June 11 - June 15: first evaluations.
-- [ ] Create launchpad import and recipe for daily builds.
+- June 11 - June 15: first evaluations.
+- [x] Restructure and optimize the following epoptes files:
+- ltsconf.py, xdg_dirs.py, wol.py, common/__init__.py.
 
 ### June 18 - June 24:
-- [ ] Restructure epoptes:
-- Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
+- [x] Restructure and optimize the following epoptes files:
+- about.py, send_message.ui, send_message.py, exec_command.py, exec_command.ui, client_information.py, client_information.ui.
 
 ### June 15 - July 1:
+- [x] Restructure and optimize the following epoptes files:
+- notifications.py, logger.py, spawn_process.py, benchmark.ui.
 
 ### July 2 - July 8:
+- [x] Restructure and optimize the following epoptes files:
+- benchmark.py, bashplex.py, commands.py, exchange.py, guiplex.py, uiconnection.py
+- [x] File and resolve issue #58: kill old benchmarks on start and avoid blocking.
+
+# Scheduled future work:
 
 ### July 9 - July 15:
 - [ ] July 9 - July 13: second evaluations.
 - [ ] Update debian packaging.
+- [ ] Create launchpad import and recipe for daily builds.
 
 ### July 16 - July 22:
+- [ ] Restructure and optimize the following epoptes files:
+- epoptesd.py, shell scripts, everything except gui.py
 
 ### July 23 - July 29:
+- [ ] Restructure gui.py.
 
 ### July 30 - August 5:
+- [ ] Optimize gui.py.
 
 ### August 6 - August 12:
+- [ ] Implement systemd units, final testing, bug squashing, and uploading.
 
 ### August 13 - August 19:
 - [ ] August 6 - August 14: students submit code and evaluations.
