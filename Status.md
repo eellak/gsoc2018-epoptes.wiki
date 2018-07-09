@@ -83,19 +83,19 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 ### July 2 - July 8:
 - [x] Restructure and optimize the following epoptes files:
-- benchmark.py, bashplex.py, commands.py, exchange.py, guiplex.py, uiconnection.py
+- benchmark.py, bashplex.py, commands.py, exchange.py.
 - [x] File and resolve issue #58: kill old benchmarks on start and avoid blocking.
 
 # Scheduled future work:
 
 ### July 9 - July 15:
 - [ ] July 9 - July 13: second evaluations.
-- [ ] Update debian packaging.
-- [ ] Create launchpad import and recipe for daily builds.
+- [x] Restructure and optimize the following epoptes files:
+- guiplex.py, uiconnection.py, epoptesd.py
 
 ### July 16 - July 22:
 - [ ] Restructure and optimize the following epoptes files:
-- epoptesd.py, shell scripts, everything except gui.py
+- Shell scripts, everything except gui.py
 
 ### July 23 - July 29:
 - [ ] Restructure gui.py.
@@ -105,6 +105,8 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 ### August 6 - August 12:
 - [ ] Implement systemd units, final testing, bug squashing, and uploading.
+- [ ] Update debian packaging.
+- [ ] Create launchpad import and recipe for daily builds.
 
 ### August 13 - August 19:
 - [ ] August 6 - August 14: students submit code and evaluations.
