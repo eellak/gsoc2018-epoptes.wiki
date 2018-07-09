@@ -77,7 +77,7 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - [x] Restructure and optimize the following epoptes files:
 - about.py, send_message.ui, send_message.py, exec_command.py, exec_command.ui, client_information.py, client_information.ui.
 
-### June 15 - July 1:
+### June 25 - July 1:
 - [x] Restructure and optimize the following epoptes files:
 - notifications.py, logger.py, spawn_process.py, benchmark.ui.
 
