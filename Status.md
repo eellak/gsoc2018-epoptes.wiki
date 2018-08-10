@@ -35,83 +35,88 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 
 ## May 14, 2018 - June 15, 2018: Students Work on their Projects
 ### May 14 - May 20:
-- [x] Migrate epoptes-client to Gtk3:
-- Pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
-- Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
-- Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
-- Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
+- Migrate epoptes-client to Gtk3:
+  - Pull request: [message: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/3).
+  - Pull request: [remote-assistance: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/4).
+  - Pull request: [screenshot: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/5).
+  - Pull request: [lock-screen: migrate to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/6).
 
 ### May 21 - May 27:
-- [x] Migrate epoptes to Gtk3:
-- Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
-- Replace all deprecated widgets (fortunately glade pinpoints them): GtkHBox, GtkVBox => GtkBox, GtkHButtonBox, GtkVButtonBox => GtkButtonBox, GtkAlignment => GtkGrid etc.
-- Use [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) to discover and replace deprecated code.
-- Pass a parent in set_transient_for() in all dialogs.
-- Read about [GTK Inspector](https://wiki.gnome.org/Projects/GTK%2B/Inspector), to troubleshoot visual issues.
+- Migrate epoptes to Gtk3:
+  - Pull request: [Migrate Epoptes to Gtk3](https://github.com/eellak/gsoc2018-epoptes/pull/7).
+  - Replace all deprecated widgets (fortunately glade pinpoints them): GtkHBox, GtkVBox => GtkBox, GtkHButtonBox, GtkVButtonBox => GtkButtonBox, GtkAlignment => GtkGrid etc.
+  - Use [PYTHONWARNINGS=all](https://docs.python.org/3.4/using/cmdline.html#cmdoption-W) to discover and replace deprecated code.
+  - Pass a parent in set_transient_for() in all dialogs.
+  - Read about [GTK Inspector](https://wiki.gnome.org/Projects/GTK%2B/Inspector), to troubleshoot visual issues.
 
 ### May 28 - June 3:
-- [x] Migrate epoptes-client to Python3:
-- Read python 2 to 3 migration guides.
-- [x] Migrate epoptes to Python3:
-- Read python-twisted 2 to 3 migration guides.
-- [x] Read about code style guides and software licenses:
-- Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
-- Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
-- Read [PEP 3101 -- Advanced String Formatting](https://www.python.org/dev/peps/pep-3101/).
-- Read [DEP-5 -- Machine-readable debian/copyright file](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/).
-- Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
-- Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
+- Migrate epoptes-client to Python3:
+  - Read python 2 to 3 migration guides.
+- Migrate epoptes to Python3:
+  - Read python-twisted 2 to 3 migration guides.
+- Read about code style guides and software licenses:
+  - Read [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+  - Read [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
+  - Read [PEP 3101 -- Advanced String Formatting](https://www.python.org/dev/peps/pep-3101/).
+  - Read [DEP-5 -- Machine-readable debian/copyright file](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/).
+  - Read about [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html).
+  - Read about [Software Package Data Exchange (SPDX)](https://spdx.org/).
 
 ### June 4 - June 10:
-- [x] Restructure epoptes-client:
-- Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
-- Restructure or optimize the code wherever necessary.
-- Resolve smaller pending TODOs.
+- Restructure epoptes-client:
+  - Apply [PEP 8](https://www.python.org/dev/peps/pep-0008/), [PEP 257](https://www.python.org/dev/peps/pep-0257/), [PEP 3101](https://www.python.org/dev/peps/pep-3101/), [DEP-5](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/), [Sphinx](http://www.sphinx-doc.org/en/master/usage/quickstart.html) and [SPDX](https://spdx.org/) guides.
+  - Restructure or optimize the code wherever necessary.
+  - Resolve smaller pending TODOs.
 
 ### June 11 - June 17:
-- June 11 - June 15: first evaluations.
-- [x] Restructure and optimize the following epoptes files:
-- ltsconf.py, xdg_dirs.py, wol.py, common/__init__.py.
+- [x] June 11 - June 15: first evaluations.
+- Restructure and optimize the following epoptes files:
+  - ltsconf.py, xdg_dirs.py, wol.py, common/__init__.py.
 
 ### June 18 - June 24:
-- [x] Restructure and optimize the following epoptes files:
-- about.py, send_message.ui, send_message.py, exec_command.py, exec_command.ui, client_information.py, client_information.ui.
+- Restructure and optimize the following epoptes files:
+  - about.py, send_message.ui, send_message.py, exec_command.py, exec_command.ui, client_information.py, client_information.ui.
 
 ### June 25 - July 1:
-- [x] Restructure and optimize the following epoptes files:
-- notifications.py, logger.py, spawn_process.py, benchmark.ui.
+- Restructure and optimize the following epoptes files:
+  - notifications.py, logger.py, spawn_process.py, benchmark.ui.
 
 ### July 2 - July 8:
-- [x] Restructure and optimize the following epoptes files:
-- benchmark.py, bashplex.py, commands.py, exchange.py.
-- [x] File and resolve issue #58: kill old benchmarks on start and avoid blocking.
+- Restructure and optimize the following epoptes files:
+  - benchmark.py, bashplex.py, commands.py, exchange.py.
+- File and resolve issue #58: kill old benchmarks on start and avoid blocking.
 
 ### July 9 - July 15:
 - [x] July 9 - July 13: second evaluations.
-- [x] Restructure and optimize the following epoptes files:
-- guiplex.py, uiconnection.py, epoptesd.py, constants.py, bin/epoptes.
+- Restructure and optimize the following epoptes files:
+  - guiplex.py, uiconnection.py, epoptesd.py, constants.py, bin/epoptes.
 
 ### July 16 - July 22:
-- [x] Relaunch epoptes using sg, avoid hang on gui<=>epoptes connection errors.
-- [x] Allow client versions with hyphens.
-- [x] Fix launchpad builds and various other issues.
+- Relaunch epoptes using sg when appropriate.
+- Avoid hang on gui<=>epoptes connection errors.
+- Allow client versions with hyphens.
+- Fix launchpad builds and various other issues.
 
 ### July 23 - July 29:
-- [x] Support launching from systemd->network-online.
-- [x] gui.py: fix imports, line length, indentation, spacing, menus File, Labels.
-- [x] Use Gtk.MessageDialog for common dialogs instead of glade.
+- Support launching from systemd->network-online.
+- gui.py: sanitize imports, line length, indentation, spacing, menus File, Labels.
+- Use Gtk.MessageDialog for common dialogs instead of glade.
 
 ### July 30 - August 5:
-- [x] gui.py: menus Clients, Help, toolbar, image names.
-- [x] gui.py: lower_case functions, some static functions.
-- [x] epoptes.ui: use proper names for controls.
+- gui.py: menus Clients, Help, toolbar, image names.
+- gui.py: lower_case functions, some static functions.
+- epoptes.ui: use proper names for all widgets.
 
 ### August 6 - August 12:
-- [ ] Implement systemd units, final testing, bug squashing, and uploading.
-- [ ] Update debian packaging.
-- [ ] Create launchpad import and recipe for daily builds.
+- Restructure and optimize the following epoptes files:
+  - config.py, structs.py, setup.py, lib_users.py.
+- gui.py: improve thumbshot resizing, drag and drop, pylint warnings, use logger.
+- Switch shebang to #!/usr/bin/python3 to match dh_python3.
 
 ### August 13 - August 19:
-- [ ] August 6 - August 14: students submit code and evaluations.
-- [ ] August 14 - August 21: mentors submit final evaluations.
-- [ ] August 22: results announced.
+- Implement systemd units, final testing, bug squashing, and uploading.
+- Update debian packaging.
+- Create launchpad import and recipe for PPA builds.
+- [x] August 6 - August 14: students submit code and evaluations.
+- [x] August 14 - August 21: mentors submit final evaluations.
+- [x] August 22: results announced.
