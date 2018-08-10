@@ -1,5 +1,5 @@
 # Epoptes GSoC2018 Project Status
-I'll be recording the development progress in this wiki page.
+This is the development log of the Epoptes GSoC2018 Project.
 
 ## Preliminary work
 As part of my GSoC proposal, I submitted the following pull requests in github:
@@ -86,22 +86,25 @@ As part of my GSoC proposal, I submitted the following pull requests in github:
 - benchmark.py, bashplex.py, commands.py, exchange.py.
 - [x] File and resolve issue #58: kill old benchmarks on start and avoid blocking.
 
-# Scheduled future work:
-
 ### July 9 - July 15:
-- [ ] July 9 - July 13: second evaluations.
+- [x] July 9 - July 13: second evaluations.
 - [x] Restructure and optimize the following epoptes files:
-- guiplex.py, uiconnection.py, epoptesd.py
+- guiplex.py, uiconnection.py, epoptesd.py, constants.py, bin/epoptes.
 
 ### July 16 - July 22:
-- [ ] Restructure and optimize the following epoptes files:
-- Shell scripts, everything except gui.py
+- [x] Relaunch epoptes using sg, avoid hang on gui<=>epoptes connection errors.
+- [x] Allow client versions with hyphens.
+- [x] Fix launchpad builds and various other issues.
 
 ### July 23 - July 29:
-- [ ] Restructure gui.py.
+- [x] Support launching from systemd->network-online.
+- [x] gui.py: fix imports, line length, indentation, spacing, menus File, Labels.
+- [x] Use Gtk.MessageDialog for common dialogs instead of glade.
 
 ### July 30 - August 5:
-- [ ] Optimize gui.py.
+- [x] gui.py: menus Clients, Help, toolbar, image names.
+- [x] gui.py: lower_case functions, some static functions.
+- [x] epoptes.ui: use proper names for controls.
 
 ### August 6 - August 12:
 - [ ] Implement systemd units, final testing, bug squashing, and uploading.
