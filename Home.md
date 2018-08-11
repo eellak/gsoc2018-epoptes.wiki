@@ -1,10 +1,10 @@
 Project description: [https://ellak.gr/wiki/index.php?title=GSOC2018\_Projects#Epoptes](https://ellak.gr/wiki/index.php?title=GSOC2018_Projects#Epoptes)
 
-Epoptes websites: [https://epoptes.org/](https://epoptes.org/), [https://github.com/epoptes](https://github.com/epoptes)
+Epoptes websites: [http://epoptes.org/](http://epoptes.org/), [https://github.com/epoptes](https://github.com/epoptes)
 
 ## Introduction
 
-[Epoptes](https://epoptes.org/) (Επόπτης  - a Greek word for overseer) is an open source computer lab management and monitoring tool. It allows for screen broadcasting and monitoring, remote command execution, message sending, imposing restrictions like screen locking or sound muting the clients and much more! It can be installed in Ubuntu, Debian and openSUSE based labs that may contain any combination of the following: LTSP servers, thin and fat clients, non LTSP servers, standalone workstations, NX or XDMCP clients etc.
+[Epoptes](http://epoptes.org/) (Επόπτης  - a Greek word for overseer) is an open source computer lab management and monitoring tool. It allows for screen broadcasting and monitoring, remote command execution, message sending, imposing restrictions like screen locking or sound muting the clients and much more! It can be installed in Ubuntu, Debian and openSUSE based labs that may contain any combination of the following: LTSP servers, thin and fat clients, non LTSP servers, standalone workstations, NX or XDMCP clients etc.
 
 Epoptes has been undermaintained for the last couple of years. It&#39;s currently powered by Python 2 and GTK 2, while unfortunately a number of bugs have crept in due to major updates in Linux distribution packages (systemd, consolekit, VNC…).
 
