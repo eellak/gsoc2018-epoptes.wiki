@@ -1,3 +1,5 @@
+[The Greek Introduction.](https://github.com/eellak/gsoc2018-epoptes/wiki/Greek-abstract)
+
 Project description: [https://ellak.gr/wiki/index.php?title=GSOC2018\_Projects#Epoptes](https://ellak.gr/wiki/index.php?title=GSOC2018_Projects#Epoptes)
 
 Epoptes websites: [http://epoptes.org/](http://epoptes.org/), [https://github.com/epoptes](https://github.com/epoptes)
